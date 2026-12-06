@@ -40,9 +40,9 @@
     "prepack": "pnpm run build"
   },
   "dependencies": {
-    "@php-wasm/progress": "3.1.60",
-    "@wp-playground/blueprints": "3.1.60",
-    "@wp-playground/client": "3.1.60",
+    "@php-wasm/progress": "3.1.67",
+    "@wp-playground/blueprints": "3.1.67",
+    "@wp-playground/client": "3.1.67",
     "cheerio": "1.1.2",
     "esbuild": "0.25.12",
     "fflate": "0.8.3",
@@ -54,16 +54,16 @@
     "@cloudflare/workers-types": "^5.20261024.1"
   },
   "devDependencies": {
-    "@php-wasm/node": "3.1.60",
-    "@wp-playground/cli": "3.1.60",
+    "@php-wasm/node": "3.1.67",
+    "@wp-playground/cli": "3.1.67",
     "playwright": "1.64.1",
     "wrangler": "4.151.3",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "@types/yauzl": "^2.10.3",
     "@types/node": "^24.19.2",
     "typescript": "^6.0.3",
     "@cloudflare/workers-types": "^5.20261024.1",
-    "@wp-playground/wordpress": "3.1.60"
+    "@wp-playground/wordpress": "3.1.67"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
