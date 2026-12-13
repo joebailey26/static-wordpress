@@ -72,7 +72,7 @@
     "node": "^24.18.0"
   },
   "devDependencies": {
-    "@nuxt/module-builder": "^1.0.2",
+    "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.6.2",
     "nuxt": "^4.6.2",
     "h3": "^1.15.4",
